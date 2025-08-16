@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Unsplash с пагинацией и поиском</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <h1>Unsplash Галерея</h1>
+  <form id="searchBar">
+    <input type="text" id="queryInput" placeholder="Поиск картинок..." />
+    <button type="submit">Искать</button>
+  </form>
+  <div id="gallery"></div>
+  <div id="pagination">
+    <button id="prev" disabled>Назад</button>
+    <span id="pageInfo">Страница 1</span>
+    <button id="next" disabled>Вперед</button>
+  </div>
+
+  <script type="module" src="./src/ts/main.ts"></script>
+</body>
+</html>

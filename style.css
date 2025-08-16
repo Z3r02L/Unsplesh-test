@@ -1,0 +1,122 @@
+:root {
+  /* Цветовые переменные */
+  --color-primary-dark: #1a1a2e;
+  --color-secondary-dark: #16213e;
+  --color-background: #2d2d44;
+  --color-border: #4a4a8a;
+  --color-primary: #4361ee;
+  --color-primary-hover: #3a56e4;
+  --color-text-light: #e2e2e2;
+  --color-white: #fff;
+  --color-placeholder: #aaa;
+  
+  /* Дополнительные переменные для галереи */
+  --border-radius-small: 4px;
+  --border-radius-medium: 6px;
+  --border-radius-large: 10px;
+  --padding-small: 10px;
+  --padding-medium: 12px;
+  --font-size-normal: 16px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 2em;
+  background: linear-gradient(to right, var(--color-primary-dark), var(--color-secondary-dark));
+  color: var(--color-text-light);
+  min-height: 100vh;
+}
+
+h1 {
+  margin-bottom: 1em;
+  text-shadow: 0 0 10px rgba(100, 150, 255, 0.5);
+}
+
+#searchBar {
+  margin-bottom: 1em;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+#queryInput {
+  padding: var(--padding-small);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-small);
+  background-color: var(--color-background);
+  color: var(--color-white);
+  font-size: var(--font-size-normal);
+  min-width: 300px;
+}
+
+#queryInput::placeholder {
+  color: var(--color-placeholder);
+}
+
+#searchBar button {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: var(--padding-small) var(--padding-medium);
+  border-radius: var(--border-radius-small);
+  cursor: pointer;
+  font-size: var(--font-size-normal);
+  transition: background-color 0.3s;
+}
+
+#searchBar button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1em;
+}
+
+.img-card {
+  background: var(--color-background);
+  border-radius: var(--border-radius-medium);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  padding: 12px;
+  text-align: center;
+  min-height: 240px;
+  border: 1px solid var(--color-border);
+}
+
+.img-card img {
+  max-width: 100%;
+  border-radius: var(--border-radius-small);
+}
+
+#pagination {
+  margin-top: 2em;
+  display: flex;
+  gap: 1em;
+  justify-content: center;
+  align-items: center;
+}
+
+#pagination button {
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: 0.7em 1.2em;
+  border: none;
+  border-radius: var(--border-radius-small);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#pagination button:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+#pagination button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+#pageInfo {
+  min-width: 100px;
+  text-align: center;
+}
