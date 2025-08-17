@@ -24,5 +24,6 @@ dist-ssr
 *.sw?
 
 src/js/config.js
+
 src/ts/config.ts
 src/ts

@@ -61,5 +61,4 @@ nextBtn.addEventListener('click', () => {
   fetchImages(currentPage, currentQuery);
 });
 
-// Инициализация
 fetchImages(currentPage, currentQuery);
